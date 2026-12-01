@@ -155,9 +155,10 @@ O FileSwift também roda direto no celular, sem computador: o app liga o mesmo s
 
 - Os arquivos ficam na pasta `FileSwift` do celular (ao liberar "Acesso a todos os arquivos"), visível no gerenciador de arquivos e pelo cabo USB.
 - O servidor continua ligado com a tela apagada, com uma notificação fixa para desligar.
+- **Compartilhar → FileSwift:** de qualquer app (gerenciador de arquivos, galeria, WhatsApp), os arquivos vão direto para a pasta; texto ou link vira um Texto Rápido.
 - Ao ligar pela primeira vez, toque em **Criar a senha** no próprio celular.
 
-**[⬇️ Baixar o APK](https://github.com/brunomint/fileswift/releases/download/android-v1.0.0/FileSwift-1.0.0.apk)** (Android 7 ou mais novo). Na instalação, o Android pede para permitir apps de fora da Play Store. O código e como compilar estão em [`android/`](android/LEIA-ME.md).
+**[⬇️ Baixar o APK](https://github.com/brunomint/fileswift/releases/download/android-v1.1.0/FileSwift-1.1.0.apk)** (Android 7 ou mais novo). Na instalação, o Android pede para permitir apps de fora da Play Store. O código e como compilar estão em [`android/`](android/LEIA-ME.md).
 
 ## 🌐 Como acessar
 

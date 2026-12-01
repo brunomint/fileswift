@@ -157,9 +157,10 @@ FileSwift also runs straight on a phone, no computer needed: the app starts the 
 
 - Files live in the phone's `FileSwift` folder (after allowing "All files access"), visible in the file manager and over USB.
 - The server keeps running with the screen off, with a persistent notification to turn it off.
+- **Share → FileSwift:** from any app (file manager, gallery, WhatsApp), files go straight to the folder; shared text or links become a Quick Text.
 - On first start, tap **Criar a senha** (create password) on the phone itself.
 
-**[⬇️ Download the APK](https://github.com/brunomint/fileswift/releases/download/android-v1.0.0/FileSwift-1.0.0.apk)** (Android 7 or newer). Android will ask you to allow installing apps from outside the Play Store. Source code and build instructions are in [`android/`](android/LEIA-ME.md) (in Portuguese).
+**[⬇️ Download the APK](https://github.com/brunomint/fileswift/releases/download/android-v1.1.0/FileSwift-1.1.0.apk)** (Android 7 or newer). Android will ask you to allow installing apps from outside the Play Store. Source code and build instructions are in [`android/`](android/LEIA-ME.md) (in Portuguese).
 
 ## 🌐 How to access
 

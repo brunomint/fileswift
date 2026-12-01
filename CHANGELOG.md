@@ -7,6 +7,9 @@ AAAA-MM-DD.
 ## [Não lançado]
 
 ### Adicionado
+- App Android 1.1.0 ([android-v1.1.0](https://github.com/brunomint/fileswift/releases/tag/android-v1.1.0)): o
+  FileSwift aparece no menu Compartilhar do Android. Arquivos vão para a pasta; texto ou
+  link vira um Texto Rápido.
 - App Android ([android-v1.0.0](https://github.com/brunomint/fileswift/releases/tag/android-v1.0.0)): o servidor
   roda direto no celular, com endereço e QR Code na tela, notificação fixa e a pasta
   `FileSwift` do celular para os arquivos. Código em `android/`.
