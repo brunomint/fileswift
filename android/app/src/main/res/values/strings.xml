@@ -21,8 +21,34 @@
     <string name="acessos">acessos\nhoje</string>
     <string name="tempo">tempo\nligado</string>
     <string name="pasta_titulo">Pasta dos arquivos</string>
-    <string name="pasta_sem">Os arquivos estão ficando dentro do app: dá para ver e enviar pela página do FileSwift, mas não pelo gerenciador de arquivos nem pelo cabo USB. Libere o acesso e o app usa a pasta "FileSwift" do celular (o que já foi enviado vai junto).</string>
-    <string name="pasta_ok">Os arquivos ficam na pasta "%1$s" do celular: dá para mexer neles pelo gerenciador de arquivos ou pelo cabo USB também.</string>
+    <string name="pasta_sem">Os arquivos estão ficando dentro do app: dá para ver e enviar pela página do FileSwift, mas não pelo gerenciador de arquivos nem pelo cabo USB. Libere o acesso e o app usa a pasta \"FileSwift\" do celular (o que já foi enviado vai junto).</string>
+    <string name="pasta_ok">Os arquivos ficam na pasta \"%1$s\" do celular: dá para mexer neles pelo gerenciador de arquivos ou pelo cabo USB também.</string>
     <string name="pasta_reiniciar">\n\nPara começar a usar a pasta, desligue e ligue o FileSwift.</string>
     <string name="pasta_botao">Usar a pasta do celular</string>
+
+    <!-- menu Compartilhar do Android (ReceberActivity) -->
+    <plurals name="receber_salvando">
+        <item quantity="one">Salvando 1 arquivo…</item>
+        <item quantity="other">Salvando %1$d arquivos…</item>
+    </plurals>
+    <plurals name="receber_pronto">
+        <item quantity="one">1 arquivo salvo</item>
+        <item quantity="other">%1$d arquivos salvos</item>
+    </plurals>
+    <plurals name="receber_falhas">
+        <item quantity="one">1 arquivo não pôde ser lido pelo app de origem.</item>
+        <item quantity="other">%1$d arquivos não puderam ser lidos pelo app de origem.</item>
+    </plurals>
+    <string name="receber_na_pasta">Na pasta \"FileSwift\" do celular.</string>
+    <string name="receber_no_app">Na pasta do FileSwift (dentro do app).</string>
+    <string name="receber_ja_aparece">Já aparece na página para os outros aparelhos.</string>
+    <string name="receber_texto_salvando">Salvando o texto…</string>
+    <string name="receber_texto_pronto">Texto salvo</string>
+    <string name="receber_texto_info">Virou um Texto Rápido: abra em Textos, em qualquer aparelho.</string>
+    <string name="receber_desligado">O FileSwift está desligado: ligue para os outros aparelhos verem.</string>
+    <string name="receber_nada">Nada para salvar</string>
+    <string name="receber_falhou">Não deu para salvar</string>
+    <string name="receber_abrir">Abrir</string>
+    <string name="receber_ligar">Ligar agora</string>
+    <string name="fechar">Fechar</string>
 </resources>

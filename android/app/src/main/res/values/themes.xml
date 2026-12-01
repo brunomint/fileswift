@@ -6,4 +6,11 @@
         <item name="android:navigationBarColor">@color/fundo</item>
         <item name="android:colorAccent">@color/destaque</item>
     </style>
+
+    <!-- janelinha do Compartilhar: flutua por cima do app de onde veio o arquivo -->
+    <style name="Tema.Dialogo" parent="android:Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+        <item name="android:colorAccent">@color/destaque</item>
+    </style>
 </resources>

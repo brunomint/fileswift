@@ -53,6 +53,18 @@ object Pastas {
     }
 
     /**
+     * Onde os arquivos estão agora, sem mover nada (para o Compartilhar: o servidor pode estar
+     * ligado usando essa pasta, e mover os arquivos debaixo dele confundiria a galeria).
+     */
+    fun arquivosAgora(ctx: Context): File {
+        val publica = publica()
+        if (temAcesso(ctx) && (publica.isDirectory || publica.mkdirs())) return publica
+        return interna(ctx).apply { mkdirs() }
+    }
+
+    fun ehPublica(pasta: File): Boolean = pasta.absolutePath == publica().absolutePath
+
+    /**
      * Avisa o Android dos arquivos da pasta: sem isso, gerenciadores de arquivos que leem o
      * índice de mídia (e o PC pelo cabo USB) não mostram o que foi criado direto no disco.
      */

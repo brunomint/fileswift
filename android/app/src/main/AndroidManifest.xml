@@ -34,6 +34,27 @@
             </intent-filter>
         </activity>
 
+        <!-- "FileSwift" no menu Compartilhar (gerenciador de arquivos, galeria, WhatsApp…):
+             arquivos vão para a pasta; texto ou link vira Texto Rápido -->
+        <activity
+            android:name=".ReceberActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:label="@string/app_name"
+            android:taskAffinity=""
+            android:theme="@style/Tema.Dialogo">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+
         <!-- o servidor roda num processo só dele: Desligar encerra o processo inteiro -->
         <service
             android:name=".ServidorService"

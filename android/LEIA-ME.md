@@ -12,6 +12,10 @@ entram pelo endereço ou pelo QR code que aparece na tela do app.
 - **Servidor (`ServidorService.kt`)**: roda num processo só dele (`:servidor`), com
   notificação fixa, CPU/Wi-Fi acordados e `MulticastLock` para o mDNS (`fs.local`).
   Desligar encerra o processo.
+- **Compartilhar (`ReceberActivity.kt`, `Receber.kt`)**: o FileSwift aparece no menu
+  Compartilhar do Android. Arquivos (um ou vários) vão para a pasta do FileSwift, sem
+  sobrescrever (`foto (2).jpg`); texto ou link vira um Texto Rápido, gravado direto no
+  `fileswift.db`. Funciona com o servidor desligado (oferece "Ligar agora").
 - **Ponte (`python/fileswift_android.py`)**: aponta as pastas e a porta e liga o waitress.
 - **Código do servidor**: não é copiado para cá. Na hora de compilar, a tarefa
   `copiarServidor` leva `main.py`, `templates/` e `static/logo.png` da raiz para os assets;
@@ -41,8 +45,9 @@ APK em `app/build/outputs/apk/release/app-release.apk`.
 precisa sair com essa mesma chave, ou o Android recusa instalar por cima. Sem o
 `keystore.properties`, o APK sai com a chave de debug do PC (bom só para testar).
 
-**Nova versão:** suba `numeroVersao` em `app/build.gradle.kts` (o nome vem do `VERSION`
-da raiz), compile e anexe o APK numa Release `android-vX.Y.Z` no GitHub.
+**Nova versão:** suba `versao` e `numeroVersao` em `app/build.gradle.kts` (a versão do
+Android é separada do `VERSION` do desktop), compile, anexe o APK numa Release
+`android-vX.Y.Z` no GitHub e troque o link do APK nos dois READMEs.
 
 As dependências estão em `requirements-android.txt`: as mesmas da raiz, menos o Pillow
 (11.0.0, a versão que o Chaquopy tem compilada) e o zeroconf (0.39.4, a última em Python puro).

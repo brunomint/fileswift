@@ -12,8 +12,10 @@ plugins {
 }
 
 val raizRepo = rootProject.projectDir.parentFile
-val versao = raizRepo.resolve("VERSION").readText().trim()
-val numeroVersao = 1
+// versão do app Android, separada do VERSION da raiz (o do desktop): o app pode ganhar
+// coisas só dele (como o Compartilhar) sem mudar a versão do .deb/.exe
+val versao = "1.1.0"
+val numeroVersao = 2
 
 android {
     namespace = "io.github.brunomint.fileswift"
