@@ -159,7 +159,7 @@ FileSwift also runs straight on a phone, no computer needed: the app starts the 
 - The server keeps running with the screen off, with a persistent notification to turn it off.
 - On first start, tap **Criar a senha** (create password) on the phone itself.
 
-Android 7 or newer. Source code and build instructions are in [`android/`](android/LEIA-ME.md) (in Portuguese).
+**[⬇️ Download the APK](https://github.com/brunomint/fileswift/releases/download/android-v1.0.0/FileSwift-1.0.0.apk)** (Android 7 or newer). Android will ask you to allow installing apps from outside the Play Store. Source code and build instructions are in [`android/`](android/LEIA-ME.md) (in Portuguese).
 
 ## 🌐 How to access
 

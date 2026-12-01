@@ -34,8 +34,15 @@ JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./gradlew assembleRelease   # celul
 JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 ./gradlew assembleDebug -Pemulador   # + x86_64
 ```
 
-APK em `app/build/outputs/apk/release/app-release.apk`. Sem `keystore.properties`
-(fora do git), sai assinado com a chave de debug deste PC.
+APK em `app/build/outputs/apk/release/app-release.apk`.
+
+**Assinatura:** as versões publicadas são assinadas com a chave do FileSwift
+(`keystore.properties`, fora do git; SHA-256 `6F:47:FF:FF:…:B7:75:94`). Toda atualização
+precisa sair com essa mesma chave, ou o Android recusa instalar por cima. Sem o
+`keystore.properties`, o APK sai com a chave de debug do PC (bom só para testar).
+
+**Nova versão:** suba `numeroVersao` em `app/build.gradle.kts` (o nome vem do `VERSION`
+da raiz), compile e anexe o APK numa Release `android-vX.Y.Z` no GitHub.
 
 As dependências estão em `requirements-android.txt`: as mesmas da raiz, menos o Pillow
 (11.0.0, a versão que o Chaquopy tem compilada) e o zeroconf (0.39.4, a última em Python puro).

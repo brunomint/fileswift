@@ -6,6 +6,11 @@ AAAA-MM-DD.
 
 ## [Não lançado]
 
+### Adicionado
+- App Android ([android-v1.0.0](https://github.com/brunomint/fileswift/releases/tag/android-v1.0.0)): o servidor
+  roda direto no celular, com endereço e QR Code na tela, notificação fixa e a pasta
+  `FileSwift` do celular para os arquivos. Código em `android/`.
+
 ## [1.0.0] - 2026-11-10
 
 Primeira versão estável. A partir daqui a numeração segue o formato

@@ -157,7 +157,7 @@ O FileSwift também roda direto no celular, sem computador: o app liga o mesmo s
 - O servidor continua ligado com a tela apagada, com uma notificação fixa para desligar.
 - Ao ligar pela primeira vez, toque em **Criar a senha** no próprio celular.
 
-Android 7 ou mais novo. O código e como compilar estão em [`android/`](android/LEIA-ME.md).
+**[⬇️ Baixar o APK](https://github.com/brunomint/fileswift/releases/download/android-v1.0.0/FileSwift-1.0.0.apk)** (Android 7 ou mais novo). Na instalação, o Android pede para permitir apps de fora da Play Store. O código e como compilar estão em [`android/`](android/LEIA-ME.md).
 
 ## 🌐 Como acessar
 
