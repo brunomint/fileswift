@@ -1,6 +1,9 @@
 .git
 .github
 
+# App Android (não entra na imagem)
+android/
+
 # Docker
 Dockerfile
 docker-compose.yml

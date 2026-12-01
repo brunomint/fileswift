@@ -151,6 +151,16 @@ On Umbrel, install Portainer from the app store and follow the same steps.
 
 In every case FileSwift uses the server's own network (`network_mode: host`), so `fs.local` and the QR Code work: open `http://<server-ip>:5678`. Port 5678 must be free.
 
+## 📱 On Android
+
+FileSwift also runs straight on a phone, no computer needed: the app starts the same server inside Android and shows the address and QR Code for the other devices on the Wi-Fi.
+
+- Files live in the phone's `FileSwift` folder (after allowing "All files access"), visible in the file manager and over USB.
+- The server keeps running with the screen off, with a persistent notification to turn it off.
+- On first start, tap **Criar a senha** (create password) on the phone itself.
+
+Android 7 or newer. Source code and build instructions are in [`android/`](android/LEIA-ME.md) (in Portuguese).
+
 ## 🌐 How to access
 
 Once started, the server is available at:

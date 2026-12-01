@@ -149,6 +149,16 @@ No Umbrel, instale o Portainer pela loja de apps e siga o mesmo caminho (dica do
 
 Em todos os casos o FileSwift usa a rede do próprio servidor (`network_mode: host`), para o `fs.local` e o QR Code funcionarem: abra `http://<ip-do-servidor>:5678`. A porta 5678 precisa estar livre.
 
+## 📱 No Android
+
+O FileSwift também roda direto no celular, sem computador: o app liga o mesmo servidor dentro do Android e mostra o endereço e o QR Code para os outros aparelhos do Wi-Fi entrarem.
+
+- Os arquivos ficam na pasta `FileSwift` do celular (ao liberar "Acesso a todos os arquivos"), visível no gerenciador de arquivos e pelo cabo USB.
+- O servidor continua ligado com a tela apagada, com uma notificação fixa para desligar.
+- Ao ligar pela primeira vez, toque em **Criar a senha** no próprio celular.
+
+Android 7 ou mais novo. O código e como compilar estão em [`android/`](android/LEIA-ME.md).
+
 ## 🌐 Como acessar
 
 Depois de iniciado, o servidor fica disponível em:
