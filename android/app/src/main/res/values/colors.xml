@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- as mesmas cores da janela do FileSwift no computador (gui_launcher.py) -->
+    <color name="fundo">#1A1A2E</color>
+    <color name="cartao">#16213E</color>
+    <color name="cartao_borda">#0F3460</color>
+    <color name="destaque">#E94560</color>
+    <color name="destaque_escuro">#B8344C</color>
+    <color name="texto">#FFFFFF</color>
+    <color name="texto2">#B0B0B0</color>
+    <color name="verde">#4ADE80</color>
+    <color name="amarelo">#FBBF24</color>
+    <color name="desligado">#3A3A52</color>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FileSwift</string>
+    <string name="subtitulo">Seus arquivos em qualquer aparelho da casa</string>
+    <string name="ligar">Ligar</string>
+    <string name="desligar">Desligar</string>
+    <string name="ligado">● Ligado</string>
+    <string name="desligado">● Desligado</string>
+    <string name="ligando">● Ligando…</string>
+    <string name="preparando">Preparando os arquivos (só na primeira vez)…</string>
+    <string name="canal">Servidor ligado</string>
+    <string name="abrir_aqui">Abrir neste celular</string>
+    <string name="compartilhar">Compartilhar link</string>
+    <string name="dica_endereco">Nos outros aparelhos (mesmo Wi-Fi), abra este endereço ou aponte a câmera para o QR code.</string>
+    <string name="sem_wifi">Sem Wi-Fi</string>
+    <string name="dica_sem_wifi">Conecte o celular a um Wi-Fi (ou ligue o roteador do celular) para os outros aparelhos entrarem.</string>
+    <string name="senha_titulo">Crie a senha primeiro</string>
+    <string name="senha_texto">Enquanto não houver senha, quem abrir o endereço primeiro escolhe a senha. Crie a sua agora, por este celular.</string>
+    <string name="senha_botao">Criar a senha</string>
+    <string name="conectados">aparelhos\nconectados</string>
+    <string name="acessos">acessos\nhoje</string>
+    <string name="tempo">tempo\nligado</string>
+    <string name="pasta_titulo">Pasta dos arquivos</string>
+    <string name="pasta_sem">Os arquivos estão ficando dentro do app: dá para ver e enviar pela página do FileSwift, mas não pelo gerenciador de arquivos nem pelo cabo USB. Libere o acesso e o app usa a pasta "FileSwift" do celular (o que já foi enviado vai junto).</string>
+    <string name="pasta_ok">Os arquivos ficam na pasta "%1$s" do celular: dá para mexer neles pelo gerenciador de arquivos ou pelo cabo USB também.</string>
+    <string name="pasta_reiniciar">\n\nPara começar a usar a pasta, desligue e ligue o FileSwift.</string>
+    <string name="pasta_botao">Usar a pasta do celular</string>
+</resources>

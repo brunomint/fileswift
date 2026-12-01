@@ -1,0 +1,15 @@
+# Dependências do servidor dentro do app Android (Chaquopy, Python 3.10).
+# Mesmas versões do requirements.txt da raiz, menos duas:
+# - Pillow: o Chaquopy só tem o Pillow já compilado para Android em versões
+#   próprias (11.0.0 para o 3.10).
+# - zeroconf: da 0.40 em diante só sai compilado (Cython) para PC; a 0.39.4 é a
+#   última em Python puro, com a mesma API que o main.py usa.
+Flask==2.3.3
+Werkzeug==2.3.7
+zeroconf==0.39.4
+qrcode==7.4.2
+Pillow==11.0.0
+requests==2.31.0
+waitress==3.0.0
+Flask-WTF==1.2.1
+WTForms==3.1.2
